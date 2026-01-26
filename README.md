@@ -12,7 +12,7 @@
 
 - 📝 我经常将我的博客写在 **[https://www.a703201sworld.top/](https://www.a703201sworld.top/)**
 
-- 📄 了解我的经历在 **[https://resume.a703201sworld.top/](https://resume.a703201sworld.top/)**
+- 📄 了解我的经历在 **[https://www.a703201sworld.top/resume/](https://www.a703201sworld.top/resume)**
 
 <h3 align="left">与我保持连接:</h3>
 <p align="left">

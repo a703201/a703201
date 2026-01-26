@@ -12,7 +12,7 @@
 
 - 📝 I regularly write articles on **[https://www.a703201sworld.top/](https://www.a703201sworld.top/)**
 
-- 📄 Know about my experiences **[https://resume.a703201sworld.top/](https://resume.a703201sworld.top/)**
+- 📄 Know about my experiences **[https://www.a703201sworld.top/resume](https://www.a703201sworld.top/resume)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
