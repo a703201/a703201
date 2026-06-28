@@ -4,8 +4,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=a703201&label=Profile views&color=0e75b6&style=flat" alt="a703201" /> </p>
 
-- 🔭 I'm currently working in **TEAM HEY**
-
 - 🌱 I'm currently learning **Python, C++ and Cangjie**
 
 - 📫 How to reach me **Lumio_a7032@qq.com**
