@@ -1,0 +1,6 @@
+# WorkBuddy workspace data (local only, do not push)
+.workbuddy/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
