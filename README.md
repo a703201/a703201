@@ -9,7 +9,6 @@
     <span style="color:#d2d2d7;margin:0 8px;">·</span>
     <a href="README.fr.md" style="color:#1d1d1f;text-decoration:none;">🇫🇷 Français</a>
   </p>
-  <div style="width:96px;height:1px;background-color:#d2d2d7;margin:28px auto 0;"></div>
 </div>
 
 <p align="center" style="margin:16px 0 0;font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;">
@@ -17,7 +16,7 @@
 </p>
 
 <h2 align="center" style="font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#1d1d1f;font-weight:700;margin:48px 0 12px;letter-spacing:-0.3px;">关于我</h2>
-<div align="center" style="width:48px;height:3px;background-color:#0071e3;border-radius:2px;margin:0 auto 28px;"></div>
+<p align="center" style="margin:0 0 28px;"><img src="assets/line.svg" width="48" height="3" alt=""/></p>
 
 <div align="center" style="font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#3a3a3c;line-height:2.1;font-size:15px;max-width:680px;margin:0 auto;">
   🎓 就读于 <b>桂林电子科技大学</b><br/>
@@ -29,7 +28,7 @@
 </div>
 
 <h2 align="center" style="font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#1d1d1f;font-weight:700;margin:48px 0 12px;letter-spacing:-0.3px;">正在做的事</h2>
-<div align="center" style="width:48px;height:3px;background-color:#0071e3;border-radius:2px;margin:0 auto 28px;"></div>
+<p align="center" style="margin:0 0 28px;"><img src="assets/line.svg" width="48" height="3" alt=""/></p>
 
 <div align="center" style="font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#3a3a3c;line-height:2.1;font-size:15px;max-width:680px;margin:0 auto;">
   📱 学习 <b>鸿蒙（HarmonyOS）应用开发</b>，使用 ArkTS + ArkUI 构建跨端应用<br/>
@@ -39,7 +38,7 @@
 </div>
 
 <h2 align="center" style="font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#1d1d1f;font-weight:700;margin:48px 0 12px;letter-spacing:-0.3px;">技术栈</h2>
-<div align="center" style="width:48px;height:3px;background-color:#0071e3;border-radius:2px;margin:0 auto 28px;"></div>
+<p align="center" style="margin:0 0 28px;"><img src="assets/line.svg" width="48" height="3" alt=""/></p>
 
 <div align="center" style="font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;">
   <p style="margin:0 0 12px;font-size:13px;font-weight:600;color:#86868b;letter-spacing:2px;">编程语言</p>
@@ -65,10 +64,10 @@
   </p>
 </div>
 
-<div align="center" style="background-color:#f5f5f7;border-radius:20px;padding:36px 24px;margin:48px 0 0;font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;">
+<div align="center" style="border:1px solid #e5e5ea;border-radius:20px;padding:36px 24px;margin:48px 0 0;font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;">
   <p style="margin:0 0 8px;font-size:18px;font-weight:700;color:#1d1d1f;">支持我 · 爱发电</p>
-  <p style="margin:0 auto 20px;max-width:520px;font-size:14px;color:#6e6e73;line-height:1.7;">如果这个仓库、我的博客或开源内容对你有帮助，欢迎请我喝杯咖啡 ☕ —— 你的支持是我持续创作与分享的最大动力。</p>
-  <a href="https://ifdian.net/a/a703201" style="background-color:#0071e3;color:#ffffff;text-decoration:none;border-radius:980px;padding:8px 24px;font-size:15px;font-weight:600;">☕ 去爱发电支持我</a>
+  <p style="margin:0 auto 24px;max-width:520px;font-size:14px;color:#6e6e73;line-height:1.7;">如果这个仓库、我的博客或开源内容对你有帮助，欢迎请我喝杯咖啡 ☕ —— 你的支持是我持续创作与分享的最大动力。</p>
+  <a href="https://ifdian.net/a/a703201"><img src="assets/btn-support-zh.svg" alt="去爱发电支持我"/></a>
 </div>
 
 <div align="center" style="margin:56px 0 8px;font-family:'HarmonyOS Sans SC','HarmonyOS Sans','MiSans',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;">
